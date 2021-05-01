@@ -12,6 +12,10 @@ Here are some projects we like. Making any of these projects will help you build
 ### Medium Projects
 <table style="width:100%">
   <tr>
+    <th> style="width:20%" </th>
+    <th> style="width:80%" </th>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/BainbridgeArtisanResourceNetwork/ETA-Documents/blob/main/Wiki_images/125%20poker%20chips%20-%20small.JPG" 
 alt="125 2 sided poker chips and box">
