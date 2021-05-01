@@ -3,6 +3,9 @@ Here are some projects we like. Making any of these projects will help you build
 **Contribute:** If you have a project you'd like to contribute, contact us at ETA.lead@bainbridgebarn.org 
 
 ### Easy projects
+|picture| Description|
+|:-:    | :--        |
+
 
 ### Medium Projects
 
