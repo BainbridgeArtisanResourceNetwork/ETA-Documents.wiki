@@ -12,8 +12,8 @@ Here are some projects we like. Making any of these projects will help you build
 ### Medium Projects
 <table style="width:100%">
   <tr>
-    <th> style="width:20%" </th>
-    <th> style="width:80%" </th>
+    <th style="width:20%" > </th>
+    <th style="width:80%" > </th>
   </tr>
   <tr>
     <td>
