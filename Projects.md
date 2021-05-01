@@ -16,7 +16,7 @@ Here are some projects we like. Making any of these projects will help you build
     <th style="width:80%" > </th>
   </tr>
   <tr>
-    <td>
+    <td style="width:20%" >
       <img src="https://github.com/BainbridgeArtisanResourceNetwork/ETA-Documents/blob/main/Wiki_images/125%20poker%20chips%20-%20small.JPG" 
 alt="125 2 sided poker chips and box">
    </td>
