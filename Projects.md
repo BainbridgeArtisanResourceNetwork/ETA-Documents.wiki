@@ -11,10 +11,8 @@ Here are some projects we like. Making any of these projects will help you build
 
 ### Medium Projects
 <table style="width:100%">
-  <colgroup>
      <col span="1" style="width: 20%;"> <!-- Sets the first column to be 20% of the table width  -->
      <col span="1" style="width: 80%;"> <!-- Sets the second column to be 20% of the table width  -->
-    </colgroup>
   <tr>   <!-- Starts a new table row for the next project  -->
     <td ><!-- First column - the link to the picture goes on the next line  -->
       <img src="https://github.com/BainbridgeArtisanResourceNetwork/ETA-Documents/blob/main/Wiki_images/125%20poker%20chips%20-%20small.JPG" 
