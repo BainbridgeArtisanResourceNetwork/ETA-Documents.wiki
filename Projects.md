@@ -21,10 +21,13 @@ Here are some projects we like. Making any of these projects will help you build
 alt="125 2 sided poker chips and box">
    </td><!-- End of the First column  -->
     <td><!-- Second column - the project description goes below here You need to use HTML formatting for bold, italic, etc.  -->
-**125 2-sided poker chips and storage box.**<br /> This project is similar to the EASY version, but the chips have their values engraved on both sides. You'll learn a simple technique for etching one side of your material then accurately aligning it when you flip it over to etch the other side and cut out the parts.  In this project, you'll make 125 poker chips with values on both sides and a box to carry them. Use the the link to download a zip file with instructions and  the two LightBurn files you'll need.<br />
-**Skills**: Beginner Laser cutter<br />
-**Materials**: This project uses 2 pieces of 3mm plywood available for purchase in the studio<br />
-**Files to download**: [Download the files](https://github.com/BainbridgeArtisanResourceNetwork/ETA-Documents/raw/main/Project%20-%20125%202-sided%20poker%20chips%20and%20box%20-%20MEDIUM/Project%20-%20125%202-sided%20poker%20chips%20and%20box%20-%20MEDIUM.zip)</td>
+<b>125 2-sided poker chips and storage box.<b><br /> This project is similar to the EASY version, but the chips have their values engraved on both sides. You'll learn a simple technique for etching one side of your material then accurately aligning it when you flip it over to etch the other side and cut out the parts.  In this project, you'll make 125 poker chips with values on both sides and a box to carry them. Use the the link to download a zip file with instructions and  the two LightBurn files you'll need.<br />
+<b>Skills</b>: Beginner Laser cutter<br />
+<b>Materials</b>: This project uses 2 pieces of 3mm plywood available for purchase in the studio<br />
+<b>Files to download</b>:
+<a href="https://github.com/BainbridgeArtisanResourceNetwork/ETA-Documents/raw/main/Project%20-%20125%202-sided%20poker%20chips%20and%20box%20-%20MEDIUM/Project%20-%20125%202-sided%20poker%20chips%20and%20box%20-%20MEDIUM.zip">
+Download the files</a>
+ </td>
   </tr>
 </table> 
 
