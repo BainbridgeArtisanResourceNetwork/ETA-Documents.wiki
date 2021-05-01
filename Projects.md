@@ -10,7 +10,7 @@ Here are some projects we like. Making any of these projects will help you build
 
 
 ### Medium Projects
-<table style="width:100%">
+<table style="width:50%">
 <colgroup>
 <col span="1" style="width: 20%;"> <!-- Sets the first column to be 20% of the table width  -->
 <col span="1" style="width: 80%;"> <!-- Sets the second column to be 20% of the table width  -->
