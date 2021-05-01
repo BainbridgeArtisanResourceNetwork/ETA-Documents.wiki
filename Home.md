@@ -1,4 +1,4 @@
-This wiki is here to provide an organized way to find documents you are looking for. While the repository is small, we'll try to keep everything on this one page, but if it grows large, we'll create sub-pages for different categories of stuff. 
+This wiki is here to provide an organized way to find documents you are looking for. 
 
 
 ## Projects
