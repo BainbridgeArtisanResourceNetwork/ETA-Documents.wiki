@@ -21,7 +21,7 @@ Here are some projects we like. Making any of these projects will help you build
 alt="125 2 sided poker chips and box">
    </td><!-- End of the First column  -->
     <td><!-- Second column - the project description goes below here You need to use HTML formatting for bold, italic, etc.  -->
-<b>125 2-sided poker chips and storage box.<b><br /> This project is similar to the EASY version, but the chips have their values engraved on both sides. You'll learn a simple technique for etching one side of your material then accurately aligning it when you flip it over to etch the other side and cut out the parts.  In this project, you'll make 125 poker chips with values on both sides and a box to carry them. Use the the link to download a zip file with instructions and  the two LightBurn files you'll need.<br />
+<b>125 2-sided poker chips and storage box.</b><br /> This project is similar to the EASY version, but the chips have their values engraved on both sides. You'll learn a simple technique for etching one side of your material then accurately aligning it when you flip it over to etch the other side and cut out the parts.  In this project, you'll make 125 poker chips with values on both sides and a box to carry them. Use the the link to download a zip file with instructions and  the two LightBurn files you'll need.<br />
 <b>Skills</b>: Beginner Laser cutter<br />
 <b>Materials</b>: This project uses 2 pieces of 3mm plywood available for purchase in the studio<br />
 <b>Files to download</b>:
