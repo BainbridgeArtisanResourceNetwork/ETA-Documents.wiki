@@ -6,7 +6,7 @@ Here are some projects we like. Making any of these projects will help you build
 ### Easy projects
 |picture| Description|
 |:-:    | :--        |
-|![125 poker chips and box](https://github.com/BainbridgeArtisanResourceNetwork/ETA-Documents/blob/main/Wiki_images/125%20poker%20chips%20-%20small.JPG)| In this project, you'll practice basic laser skills to make 125 poker chips with values on one side and a box to carry them. Use the the links below to download the instructions and LightBurn files you'll need.<br /> 
+|![125 poker chips and box](https://github.com/BainbridgeArtisanResourceNetwork/ETA-Documents/blob/main/Wiki_images/125%20poker%20chips%20-%20small.JPG)| In this project, you'll practice basic laser skills to make 125 poker chips with values on one side and a box to carry them. Use the the links below to download the instructions and LightBurn files you'll need.<br />
 **Skills**: Beginner Laser cutter<br />
 **Materials**: This project uses 2 pieces of 3mm plywood available for purchase in the studio<br />
 **Files to download**: [Download Instructions](https://github.com/BainbridgeArtisanResourceNetwork/ETA-Documents/raw/main/Project%20125%20poker%20chips%20and%20box%20-%20EASY/Instructions%20-%20125%20poker%20chips%20and%20box%20EASY.pdf)<br />
